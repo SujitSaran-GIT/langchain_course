@@ -1,0 +1,30 @@
+
+# Langchain core
+langchain
+langchain-core
+
+
+# OpenAI Integration
+openai
+langchain-openai
+
+# Anthropic Integration
+langchain-anthropic
+
+
+# Google Gemini Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Machine Learning Frameworks
+scikit-learn
+numpy 
+pandas
+
+# GROQ Integration
+langchain-groq
